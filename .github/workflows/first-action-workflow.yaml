@@ -1,0 +1,9 @@
+name: First Action Test
+on: [push]
+
+jobs:
+  run-shell-commnds:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Run a command
+        run: echo "This is first action"
